@@ -1,0 +1,42 @@
+{
+  "name": "电影感",
+  "description": "戏剧性光影，高对比度，氛围感强，电影级画面",
+  "visualStyle": "cinematic",
+  "tts": {
+    "voice": "zh_female_vv_uranus_bigtts",
+    "speed": 0.75,
+    "volume": 55
+  },
+  "image": {
+    "model": "wan2.6-t2i",
+    "size": "960*1696",
+    "styleDesc": "电影感画面，戏剧性光影，高对比度，氛围感强"
+  },
+  "script": {
+    "temperature": 0.85,
+    "sentenceMaxLen": 16,
+    "totalSegments": [
+      10,
+      14
+    ],
+    "structure": "悬念→铺垫→冲突→高潮→留白",
+    "mood": "戏剧张力"
+  },
+  "prompt": {
+    "temperature": 1.0,
+    "maxTokens": 350,
+    "keywords": [
+      "电影",
+      "光影",
+      "高对比",
+      "氛围",
+      "逆光",
+      "景深"
+    ]
+  },
+  "music": {
+    "genre": "cinematic_epic",
+    "bpm": 85,
+    "mood": "dramatic"
+  }
+}

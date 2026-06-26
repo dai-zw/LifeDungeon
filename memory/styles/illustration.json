@@ -1,0 +1,42 @@
+{
+  "name": "插画风格",
+  "description": "温暖治愈插画风格，柔光，低饱和度，手绘质感",
+  "visualStyle": "illustration",
+  "tts": {
+    "voice": "zh_female_vv_uranus_bigtts",
+    "speed": 0.75,
+    "volume": 45
+  },
+  "image": {
+    "model": "wan2.6-t2i",
+    "size": "960*1696",
+    "styleDesc": "温暖治愈插画风格，柔光，低饱和度，手绘质感"
+  },
+  "script": {
+    "temperature": 0.75,
+    "sentenceMaxLen": 20,
+    "totalSegments": [
+      8,
+      10
+    ],
+    "structure": "引入→日常→温暖瞬间→升华→结尾",
+    "mood": "温暖治愈"
+  },
+  "prompt": {
+    "temperature": 0.8,
+    "maxTokens": 250,
+    "keywords": [
+      "插画",
+      "温暖",
+      "柔光",
+      "低饱和",
+      "手绘",
+      "治愈"
+    ]
+  },
+  "music": {
+    "genre": "lofi_chill",
+    "bpm": 65,
+    "mood": "warm"
+  }
+}

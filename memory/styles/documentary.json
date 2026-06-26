@@ -1,0 +1,41 @@
+{
+  "name": "纪实摄影",
+  "description": "真实自然光线，画面有呼吸感，冷峻客观的纪录片风格",
+  "visualStyle": "documentary",
+  "tts": {
+    "voice": "zh_female_vv_uranus_bigtts",
+    "speed": 0.75,
+    "volume": 50
+  },
+  "image": {
+    "model": "wan2.6-t2i",
+    "size": "960*1696",
+    "styleDesc": "纪实摄影风格，真实自然光线，画面有呼吸感"
+  },
+  "script": {
+    "temperature": 0.8,
+    "sentenceMaxLen": 18,
+    "totalSegments": [
+      8,
+      12
+    ],
+    "structure": "钩子→铺垫→细节冲击→高潮→结尾",
+    "mood": "冷峻中带温暖"
+  },
+  "prompt": {
+    "temperature": 0.9,
+    "maxTokens": 300,
+    "keywords": [
+      "纪实",
+      "自然光",
+      "真实",
+      "街拍",
+      "特写"
+    ]
+  },
+  "music": {
+    "genre": "ambient_piano",
+    "bpm": 70,
+    "mood": "contemplative"
+  }
+}

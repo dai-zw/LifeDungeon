@@ -1,0 +1,87 @@
+{
+  "name": "人生副本原版",
+  "description": "基于example.mp4（重卡司机）提取的黄金模板。Level递进叙事、第二人称冷峻视角、纪录片纪实风格。所有视频生成均以此为基准。",
+  "visualStyle": "life_copy",
+  "isMaster": true,
+  "isBuiltin": true,
+
+  "script": {
+    "temperature": 0.8,
+    "sentenceMaxLen": 22,
+    "sentenceAvgTarget": 12,
+    "totalSegments": [150, 300],
+    "targetDurationSec": 540,
+    "structure": "钩子(系列标题+职业解锁) → Level递进叙事(Level 1→N，每级揭示一个生存真相) → 结尾(循环轮回/开放式留白)",
+    "narrativeSystem": "Level递进",
+    "person": "第二人称「你」",
+    "mood": "冷峻克制的旁观视角，逐步递进到麻木绝望",
+    "techniques": [
+      "Level递进系统：用游戏化Level 1-N分阶段揭示职业真相",
+      "具象数字冲击：每个阶段必须有具体数字（工资、时间、价格、里程）",
+      "反常识细节：外行不知道的真实生存细节",
+      "第二人称冷峻视角：全程用'你'，保持距离感而非煽情",
+      "开放式循环结尾：新人接棒/循环继续，不给出答案",
+      "家庭情感线：通过缺席/疏离展示代价，而非直接煽情",
+      "身体异化叙事：人变成机器的零件/工具本身"
+    ],
+    "emotionCurve": [
+      {"phase": "钩子", "emotion": "好奇/冲击", "durationPct": 0.05},
+      {"phase": "希望", "emotion": "兴奋/期待", "durationPct": 0.10},
+      {"phase": "拼命", "emotion": "紧张/压抑", "durationPct": 0.15},
+      {"phase": "被压榨", "emotion": "愤怒/无助", "durationPct": 0.20},
+      {"phase": "意外/代价", "emotion": "恐惧/绝望", "durationPct": 0.20},
+      {"phase": "健康/家庭代价", "emotion": "心酸/苦涩", "durationPct": 0.15},
+      {"phase": "认命/麻木", "emotion": "超然/冷漠", "durationPct": 0.10},
+      {"phase": "循环", "emotion": "唏嘘/留白", "durationPct": 0.05}
+    ]
+  },
+
+  "prompt": {
+    "temperature": 0.9,
+    "maxTokens": 300,
+    "keywords": ["日系动画", "电影级光影", "卡通渲染", "细腻笔触", "高饱和度", "特写", "中景", "远景", "公路", "工业感", "手部", "方向盘", "驾驶室"],
+    "styleDesc": "日系动画电影风格，吉卜力/新海诚质感，细腻手绘笔触，电影级光影，高饱和度色彩，画面有呼吸感和压迫感交替",
+    "compositionRules": [
+      "钩子阶段：极近特写（手、合同、钥匙、方向盘）",
+      "希望阶段：中景（驾驶室内部、公路远景）",
+      "拼命阶段：特写+夜景（仪表盘、雨刷器、疲劳的面部）",
+      "被压榨阶段：手机屏幕/系统界面 特写",
+      "意外阶段：远景+事故环境（公路、冰雪、爆胎）",
+      "代价阶段：人物面部特写（衰老细节）、空镜（家庭照片）",
+      "麻木阶段：固定机位长镜头、远景",
+      "结尾：对比构图（新人vs老人）、背影/暗调"
+    ],
+    "colorPalette": "高饱和度日系动画色调，电影级光影渲染。仅在'家庭/温暖'瞬间出现暖金色调破格"
+  },
+
+  "image": {
+    "model": "wan2.6-t2i",
+    "size": "960*1696",
+    "styleDesc": "日系动画电影风格，吉卜力/新海诚质感，细腻手绘笔触，电影级光影，高饱和度色彩。竖屏9:16"
+  },
+
+  "tts": {
+    "voice": "zh_female_vv_uranus_bigtts",
+    "speed": 1.2,
+    "volume": 55,
+    "speechRateCharsPerSec": 7.1,
+    "style": "女声，冷峻克制，平稳叙述不煽情。语速对标example.mp4，中等偏快。数字处轻微停顿"
+  },
+
+  "music": {
+    "genre": "ambient_dark",
+    "bpm": 65,
+    "mood": "dark_contemplative",
+    "description": "低沉的钢琴/电子氛围，配合引擎低音/公路风声。情绪随Level递进逐渐加重。高潮处加入工业噪音/金属撞击。结尾淡化回归寂静"
+  },
+
+  "duration": {
+    "defaultSec": 540,
+    "minSec": 180,
+    "maxSec": 600,
+    "perLevelSec": 60,
+    "scaleByProfession": true,
+    "hookSec": 30,
+    "endingSec": 30
+  }
+}
